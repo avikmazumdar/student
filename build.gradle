@@ -1,0 +1,15 @@
+// Top-level build.gradle (NOT app/build.gradle)
+buildscript {
+    repositories {
+        google()
+        mavenCentral()
+    }
+    dependencies {
+        classpath 'com.google.gms:google-services:4.4.2'
+    }
+}
+
+plugins {
+    // Do NOT put com.google.gms.google-services here
+    id 'com.android.application' version '8.5.2' apply false
+}

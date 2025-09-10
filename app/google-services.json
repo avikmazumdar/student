@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "651514135230",
+    "project_id": "attendance-4ea4a",
+    "storage_bucket": "attendance-4ea4a.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:651514135230:android:62b58288ef8099b135d4ef",
+        "android_client_info": {
+          "package_name": "com.example.stdnt"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBGHAtXyAgiomEi-BWUk8l_kA9hLdmu3gw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:651514135230:android:1d8638074529353e35d4ef",
+        "android_client_info": {
+          "package_name": "com.example.tchr"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBGHAtXyAgiomEi-BWUk8l_kA9hLdmu3gw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

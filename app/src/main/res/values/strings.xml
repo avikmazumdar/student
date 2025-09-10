@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">stdnt</string>
+    <string name="btn_scan_qr">Scan QR Code</string>
+    <string name="txt_result_placeholder">Scan result will appear here</string>
+</resources>
